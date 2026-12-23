@@ -11,7 +11,7 @@ A minimal LangChain-based agent project built for experimentation and learning. 
 
 ## Technology
 
-- Python 3.11
+- Python 3.13
 - LangChain
 - OpenAI API
 - dotenv for environment configuration
@@ -36,7 +36,7 @@ The application follows a simple architecture:
 
 ### Prerequisites
 
-- Python 3.11
+- Python 3.13
 - `conda` or any Python virtual environment manager
 
 ### Installation
@@ -44,6 +44,12 @@ The application follows a simple architecture:
 ```bash
 conda create -n langagent python=3.11 -y
 conda activate langagent
+pip install -r requirements.txt
+```
+or
+```terminal
+python3 -m venv .venv 
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
